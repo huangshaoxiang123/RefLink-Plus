@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d2f6e"/>
+      <stop offset="56%" stop-color="#144ea8"/>
+      <stop offset="100%" stop-color="#1d5fd1"/>
+    </linearGradient>
+    <linearGradient id="plusGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.17"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ef4444" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="330" rx="22" fill="url(#bg)"/>
+  <circle cx="1110" cy="48" r="190" fill="url(#glow)"/>
+  <circle cx="1145" cy="296" r="140" fill="#ffffff" fill-opacity="0.05"/>
+
+  <!-- Brand Icon with Plus Badge -->
+  <g transform="translate(68, 62)">
+    <rect width="88" height="88" rx="21" fill="#ffffff" fill-opacity="0.15" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/>
+    <rect x="17" y="16" width="38" height="50" rx="6" fill="#ffffff" fill-opacity="0.20" stroke="#ffffff" stroke-width="2.8"/>
+    <line x1="26" y1="29" x2="46" y2="29" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="26" y1="39" x2="41" y2="39" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="26" y1="49" x2="36" y2="49" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="62" cy="58" r="17.5" fill="url(#plusGrad)" stroke="#ffffff" stroke-width="2.6"/>
+    <path d="M62 50.5V65.5M54.5 58H69.5" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Title & Plus Pill -->
+  <text x="180" y="106" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="800" letter-spacing="0.4">RefLink</text>
+  <rect x="352" y="72" width="84" height="36" rx="18" fill="url(#plusGrad)"/>
+  <text x="394" y="96" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="800" letter-spacing="0.5">PLUS</text>
+  <text x="454" y="101" fill="#fde68a" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700">Zotero 安全交叉引用 · 主打定稿导出可点击 PDF</text>
+
+  <text x="180" y="146" fill="#e0edff" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18.5">定稿一键写入干净内部跳转链接，导出 PDF 点击角标秒跳参考文献 · 全程保持黑字、无下划线、原小上标不变</text>
+
+  <!-- Feature Pills -->
+  <g transform="translate(68, 194)" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="700">
+    <rect x="0" y="0" width="122" height="38" rx="19" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.32"/>
+    <text x="61" y="24" text-anchor="middle" fill="#ffffff">Mac · WPS</text>
+
+    <rect x="134" y="0" width="144" height="38" rx="19" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.32"/>
+    <text x="206" y="24" text-anchor="middle" fill="#ffffff">Windows · WPS</text>
+
+    <rect x="290" y="0" width="128" height="38" rx="19" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.32"/>
+    <text x="354" y="24" text-anchor="middle" fill="#ffffff">Mac · Word</text>
+
+    <rect x="430" y="0" width="150" height="38" rx="19" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.32"/>
+    <text x="505" y="24" text-anchor="middle" fill="#ffffff">Windows · Word</text>
+
+    <rect x="596" y="0" width="234" height="38" rx="19" fill="#ffffff" fill-opacity="0.96"/>
+    <text x="713" y="24" text-anchor="middle" fill="#c2410c">★ 导出 PDF 可点击直达文献</text>
+
+    <rect x="842" y="0" width="222" height="38" rx="19" fill="#ffffff" fill-opacity="0.96"/>
+    <text x="953" y="24" text-anchor="middle" fill="#1352ad">✓ 黑字无下划线 · 原小上标</text>
+  </g>
+
+  <text x="68" y="284" fill="#bfdbfe" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14">RefLink Plus 官方发布主页 · 写作保 Refresh + 定稿出可点击 PDF · 全程本地解析不上传论文 · 微信：hsx15299177861</text>
+</svg>
